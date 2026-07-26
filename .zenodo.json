@@ -1,0 +1,34 @@
+{
+  "upload_type": "publication",
+  "publication_type": "article",
+  "title": "Social and Professional Orientations of Student Youth as a Foundation for Building the Human Resource Potential in Public Authorities (Author's English translation)",
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-by-nc-4.0",
+  "creators": [
+    {
+      "name": "Gazieva, Inna A.",
+      "orcid": "0000-0002-0778-7171",
+      "affiliation": "Russian Presidential Academy of National Economy and Public Administration (RANEPA)"
+    }
+  ],
+  "description": "Author's English translation of a peer-reviewed article originally published in Russian: Gazieva I. A. Social and Professional Orientations of Student Youth as a Foundation for Building the Human Resource Potential in Public Authorities. Public Administration (Gosudarstvennaya sluzhba). 2025. Vol. 27, No. 4. pp. 79-87. EDN DHQCIH. The article presents an analysis of the results of a sociological survey conducted among students at the Russian Presidential Academy of National Economy and Public Administration (N=1943). Based on these findings, the human resource potential of public authorities is described, and conclusions are drawn about the influence of the professional environment on the formation of the social and professional orientations of future civil servants during their studies at the university. The study shows that significant predictors of an orientation towards employment in government organizations include values such as responsibility for the country's future, a desire for a high social status, and the preservation of the nation's historical memory. The most crucial factor for municipal service is a desire to benefit the society. The author also investigated the impact of socio-demographic and other factors on the desire to pursue a career in public service. Students at the Presidential Academy who study in regional areas are predominantly male and demonstrate a negative attitude towards remote working, and are more likely to be interested in working for public authorities. The original Russian article is the authoritative version and the preferred citation.",
+  "keywords": [
+    "sociology of management",
+    "sociology of youth",
+    "social orientations",
+    "professional orientations",
+    "social values",
+    "public and municipal service",
+    "human resources",
+    "социология управления",
+    "кадровый потенциал",
+    "публичная власть"
+  ],
+  "related_identifiers": [
+    {"identifier": "https://www.elibrary.ru/item.asp?edn=DHQCIH", "relation": "isVariantFormOf", "scheme": "url", "resource_type": "publication-article"},
+    {"identifier": "10.12737/2133680", "relation": "references", "resource_type": "publication-book"},
+    {"identifier": "https://www.wikidata.org/wiki/Q140355257", "relation": "isReferencedBy"}
+  ],
+  "notes": "English translation by the author. The original Russian article is © its author / the journal. This translation is released under CC BY-NC 4.0."
+}
