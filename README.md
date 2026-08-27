@@ -63,6 +63,8 @@ To point specifically to this English translation, add: Gazieva, I. A. (2025). *
 Professional Orientations of Student Youth as a Foundation for Building the Human Resource Potential
 in Public Authorities* [Author's English translation]. Zenodo. <https://doi.org/10.5281/zenodo.21610452> (preprint: SocArXiv, <https://doi.org/10.31235/osf.io/3kemp_v1>)
 
+*ГОСТ (перевод):* Газиева И. А. Social and Professional Orientations of Student Youth as a Foundation for Building the Human Resource Potential in Public Authorities : [авторский английский перевод статьи] / И. А. Газиева. — Версия 1.0. — Zenodo, 2026. — DOI: 10.5281/zenodo.21610452.
+
 ## About the author · related publications
 
 Inna A. Gazieva — Dr. Sci. (Sociology), senior researcher at the Research Center for Socio-Political
@@ -75,6 +77,13 @@ youth, professional potential.
   [Google Scholar](https://scholar.google.com/citations?user=nFADEQkAAAAJ) ·
   [eLibrary](https://www.elibrary.ru/author_profile.asp?authorid=532316) ·
   [Wikidata](https://www.wikidata.org/wiki/Q140355257)
+
+## Consistency check
+
+This repository ships a small self-check. Run `python3 tests/check_consistency.py`
+to verify that citation metadata (CITATION.cff, .zenodo.json) parse, DOIs are
+consistent across files and relative links resolve; add `--online` to also verify
+that every DOI resolves via doi.org.
 
 ## License
 
